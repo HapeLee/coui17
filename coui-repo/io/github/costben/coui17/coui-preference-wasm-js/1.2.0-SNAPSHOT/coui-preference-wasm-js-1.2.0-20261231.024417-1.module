@@ -1,0 +1,176 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../coui-preference/1.2.0-SNAPSHOT/coui-preference-1.2.0-SNAPSHOT.module",
+    "group": "io.github.costben.coui17",
+    "module": "coui-preference",
+    "version": "1.2.0-SNAPSHOT",
+    "attributes": {
+      "org.gradle.status": "integration"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.8.2"
+    }
+  },
+  "variants": [
+    {
+      "name": "wasmJsApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.costben.coui17",
+          "module": "coui-ui",
+          "version": {
+            "requires": "1.2.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.11.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "coui-preference-wasm-js-1.2.0-SNAPSHOT.klib",
+          "url": "coui-preference-wasm-js-1.2.0-SNAPSHOT.klib",
+          "size": 557588,
+          "sha512": "5970c4d53de7fbfe6b583ec741b381f8a7c722fd0d0bfaa230c8518de806e50334ce039e895fc4f6fc1d86164bda9f42ac143e900fa87f992872fa2d7906e0da",
+          "sha256": "2e6734feb4268a01ece474d7a7cfa82737962a6e39c5c04e17ce8fd84d6164a8",
+          "sha1": "702ab5ea1b2775ea38fd75e0795dc1894bfb5834",
+          "md5": "afcf73e371e9afdae05085380b4f3688"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.costben.coui17",
+          "module": "coui-ui",
+          "version": {
+            "requires": "1.2.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.11.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "coui-preference-wasm-js-1.2.0-SNAPSHOT.klib",
+          "url": "coui-preference-wasm-js-1.2.0-SNAPSHOT.klib",
+          "size": 557588,
+          "sha512": "5970c4d53de7fbfe6b583ec741b381f8a7c722fd0d0bfaa230c8518de806e50334ce039e895fc4f6fc1d86164bda9f42ac143e900fa87f992872fa2d7906e0da",
+          "sha256": "2e6734feb4268a01ece474d7a7cfa82737962a6e39c5c04e17ce8fd84d6164a8",
+          "sha1": "702ab5ea1b2775ea38fd75e0795dc1894bfb5834",
+          "md5": "afcf73e371e9afdae05085380b4f3688"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "files": [
+        {
+          "name": "coui-preference-wasm-js-1.2.0-SNAPSHOT-sources.jar",
+          "url": "coui-preference-wasm-js-1.2.0-SNAPSHOT-sources.jar",
+          "size": 98745,
+          "sha512": "95a070b3256259e8f9f59cd11d14fa1eba67abe26c5fecf9c98f332d1c3e3867b67492dfddd34f2ce83b1860bf7f0400384257f2ef1112334aeada6f556e8803",
+          "sha256": "0a7323bccb1723f8d4cb253008c5f7c258b17c6ddae2fd1d433f3b8d55ea265f",
+          "sha1": "9386f8d2e1bbe32cc7e7b59b50af95fae19c989a",
+          "md5": "ece06588a89dce3223c3be69c3f83781"
+        }
+      ]
+    },
+    {
+      "name": "wasmJsResourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.libraryelements": "kotlin-multiplatformresourcesjs",
+        "org.gradle.usage": "kotlin-multiplatformresourcesjs",
+        "org.jetbrains.kotlin.platform.type": "wasm",
+        "org.jetbrains.kotlin.wasm.target": "js"
+      },
+      "dependencies": [
+        {
+          "group": "io.github.costben.coui17",
+          "module": "coui-ui",
+          "version": {
+            "requires": "1.2.0-SNAPSHOT"
+          }
+        },
+        {
+          "group": "org.jetbrains.compose.foundation",
+          "module": "foundation",
+          "version": {
+            "requires": "1.11.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.4.10"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "coui-preference-1.2.0-SNAPSHOT.kotlin_resources.zip",
+          "url": "coui-preference-wasm-js-1.2.0-SNAPSHOT-kotlin_resources.kotlin_resources.zip",
+          "size": 368,
+          "sha512": "c8c15530970700b60534b05231d89343b4a0d8741bfe4c4fd5146491f5a157b8f2f50810cc8b489510f94ffbbeddb18f254c732413e3cd976081c67ffa015ed7",
+          "sha256": "4386eb9a3249475fbd02270c71c6a302754bc2fd9039d215353cac6eaac66a13",
+          "sha1": "e49b5e993a75507e572178e7f63d086b2df79dbd",
+          "md5": "228156179e34c35b5fbf3e18ed636ca7"
+        }
+      ]
+    }
+  ]
+}
